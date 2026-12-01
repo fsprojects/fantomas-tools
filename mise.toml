@@ -1,2 +1,7 @@
 [tools]
 dotnet = "11.0.100"
+
+# Keeps FSharp.Core from the SDK's library-packs folder out of the fsi script restore,
+# see .github/workflows/pr.yml.
+[env]
+DisableImplicitLibraryPacksFolder = "true"

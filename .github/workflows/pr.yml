@@ -6,6 +6,14 @@ on:
   pull_request:
     branches: [ main ]
 
+# `dotnet fsi build.fsx` restores its `#r "nuget: ..."` references through a generated project
+# outside this repo, so NuGet.config does not apply to it. That project then takes FSharp.Core from
+# the SDK's `FSharp/library-packs` folder, a different file than nuget.org ships for the same version.
+# It lands in the global packages folder first and the solution restore fails with NU1403 against
+# packages.lock.json. MSBuild reads this environment variable as a property in every project.
+env:
+  DisableImplicitLibraryPacksFolder: true
+
 # A workflow run is made up of one or more jobs that can run sequentially or in parallel
 jobs:
   # This workflow contains a single job called "build"
