@@ -57,9 +57,9 @@
       },
       "Feliz": {
         "type": "Direct",
-        "requested": "[3.3.3, )",
-        "resolved": "3.3.3",
-        "contentHash": "LmAq2TW9pCBu9pFhjs9JVFzVw4LydPcDaU3pP8Q+mhrVZc22T82lQBTC886lIROegcZbBWeXfM3/e9e6ccpJAA==",
+        "requested": "[3.4.0, )",
+        "resolved": "3.4.0",
+        "contentHash": "Q7dv3M+gyRuu3mVAu1oR3P56geb0ADnLJ5F7tbjGIAlZO78UmWrg/F+0K3sWMS/gSIfr/szB+lwGwityhth1pA==",
         "dependencies": {
           "Fable.Core": "4.5.0",
           "Fable.React.Types": "18.4.0",
@@ -88,9 +88,9 @@
       },
       "FSharp.Core": {
         "type": "Direct",
-        "requested": "[10.1.403, )",
-        "resolved": "10.1.403",
-        "contentHash": "SpKxPt90eSC3pfSKGLnSyucXXKVWokv1KVMTy2uQG36seOgJg14qUxjlcaWjZNWgxJtG5MeH9WpI6PQg4OR4tA=="
+        "requested": "[11.0.101, )",
+        "resolved": "11.0.101",
+        "contentHash": "XL1wfb0gujXAtnJfO7rYfxKgwufCiT8aOKqGoqKB83oxRAZ9+yiNWXinHO4x9StYuunTl/AH8eERc0hv7UXJVQ=="
       },
       "G-Research.FSharp.Analyzers": {
         "type": "Direct",
