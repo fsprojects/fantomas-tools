@@ -25,12 +25,12 @@
       },
       "Fantomas.Core": {
         "type": "Direct",
-        "requested": "[8.1.6, )",
-        "resolved": "8.1.6",
-        "contentHash": "DXca++EjebZufgB5sVnUo+7ttvwB+sWPZuN0qGd6kAXhMhdi4i/wnP6trqMSBkvE307YNubFgyZOqQBhhpn7Gw==",
+        "requested": "[8.1.8, )",
+        "resolved": "8.1.8",
+        "contentHash": "hhy0BraI58zqeqjxtARRHYF47s+DFWOK6QzwxfN4JEbBmcMA5Hzfk84rgK37q+ENlLy0R91I90HlZy9NRxRWTQ==",
         "dependencies": {
           "FSharp.Core": "10.0.100",
-          "Fantomas.FCS": "8.1.6"
+          "Fantomas.FCS": "8.1.8"
         }
       },
       "FSharp.Core": {
@@ -81,8 +81,8 @@
       },
       "Fantomas.FCS": {
         "type": "Transitive",
-        "resolved": "8.1.6",
-        "contentHash": "/dqmJSgJ/GBGoZxlbM/BjSDfxsVcG4JZauTplJsdySlIOLWr1vOc6AYDmiOid7sNpwBPqJv/oA2WM3nbXzV5dQ==",
+        "resolved": "8.1.8",
+        "contentHash": "QrK8jf8fpu1qwt4gOjFKtcNsfhNMv11ACn66OJi/M3X5JzJlKc/4uzSun0czrkswUxmtpWPNNx1N+vamkI8x6w==",
         "dependencies": {
           "FSharp.Core": "10.0.100"
         }
