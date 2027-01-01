@@ -5,7 +5,7 @@
 #
 # Pinned by digest, which pins the packages too: Amazon Linux 2023 locks its package repositories to
 # the release the image is. Dependabot moves the digest.
-FROM public.ecr.aws/amazonlinux/amazonlinux:2023@sha256:47a249649c57ca32b2d4bd5f46149383d5852610eb2c6230e33ce9c3ab8c8459
+FROM public.ecr.aws/amazonlinux/amazonlinux:2023@sha256:9e9af0f7601231ecd771b27e649d6a6e857f3b527d269950c648cc5eaf4cfa1f
 
 RUN dnf install -y --setopt=install_weak_deps=False clang zlib-devel libicu tar gzip findutils \
     && dnf clean all
